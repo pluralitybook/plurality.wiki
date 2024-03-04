@@ -2,7 +2,7 @@
 The ideas described in the [Plurality](https://www.plurality.net/) book aim to tell the world how collaborative technology can remake how we work and govern together. The book also aims to show how these ideas can work in practice. To do this, Plurality will be built using the principles described in the book. This is a challenge because it is a book about innovation and thus the platforms for the things we want to show do not exist: we are building them as we go in the process of writing the book! 
 
 ## Purpose
-This article aims to help users understand the who, what, why, when, where, and how of participating in the creation of Plurality. Outlined below is the management system that we will use to collaborate.
+This article aims to help users understand the who, what, why, when, where, and how of participating in the creation of Plurality. Outlined below is the ⿻ Plural management system that we will use to collaborate.
 
 ## Goals
 We have several interlocking goals in the design of our management system:
